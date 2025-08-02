@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="imc.js"></script>
+    <title>Calculadora IMC</title>
+</head>
+<body>
+    <header>
+        <h1>Calculadora IMC</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Calcular IMC</h2>
+
+            <label for="peso">Peso(kg)</label>
+            <input type="number" id="peso">
+
+            <label for="altura">Altura(m)</label>
+            <input type="number" id="altura">
+            
+            <button onclick="calcularImc()">Calcular</button>
+            <p id="resultado"></p>
+
+        </section>
+
+        <section>
+            <h3>Explicação dos resultados - IMC</h3>
+
+            <div>
+                <h4>IMC</h4>
+                <p>Menor que 18,5</p>
+                <p>Entre 18,5 e 24,9</p>
+                <p>Entre 25 e 29,9</p>
+                <p>Entre 30 e 39,9</p>
+                <p>Igual ou maior que 40</p>
+            </div>
+
+            <div>
+                <h4>Classificação</h4>
+                <p>Magreza</p>
+                <p>Normal</p>
+                <p>Sobrepeso</p>
+                <p>Obesidade</p>
+                <p>Obesidade Grave</p>
+            </div>
+
+            <div>
+                <h4>Grau de Obesidade</h4>
+                <p>0</p>
+                <p>0</p>
+                <p>1</p>
+                <p>2</p>
+                <p>3</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+    <p>&copy; 2025 camilo sena - Todos os direitos reservados</p>
+    </footer>
+        
+    
+    
+</body>
+</html>
